@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Court - LUXORIA</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header> 
+        <div class="logo">
+        <img src="Images/logo.02.jpeg" alt="WS Mall">
+    </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cloth.html">Clothes</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="jewelry.html">Jewelry</a>
+            <a href="cosmetics.html">Cosmetics</a>
+            <a href="food.html">Food Court</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart"> Cart <span id="cartCount">0</span></div>
+    </header>
+
+    
+<div class="page">
+  <h1>FOOD COURT</h1>
+  <div class="sub">PAKISTANI • COLD DRINKS • DESSERTS</div>
+
+  <!-- 3 MENU BUTTONS -->
+  <div class="tabs">
+    <button onclick="showMenu('pakistani',this)">Pakistani Menu</button>
+    <button onclick="showMenu('drinks',this)">Cold Drinks Menu</button>
+    <button class="active" onclick="showMenu('desserts',this)">Desserts Menu</button>
+  </div>
+
+  <!-- 1. DESSERTS MENU -->
+  <div id="desserts" class="menu-section active-section">
+    <img src="Images/menu 01.jpeg" class="menu-img" alt="Desserts Menu">
+    <h2 class="section-title">Order From Desserts Menu</h2>
+    <div class="menu-list">
+      <div class="item"><div><b>Gelato</b><br><span>Pistachio, Chocolate & Vanilla</span></div><div class="price">Rs 1,200</div><button onclick="addToCart('Gelato - Rs 1200')">Add +</button></div>
+      <div class="item"><div><b>Brownies</b><br><span>Dark chocolate, molten</span></div><div class="price">Rs 900</div><button onclick="addToCart('Brownies - Rs 900')">Add +</button></div>
+      <div class="item"><div><b>Truffle Pasta</b><br><span>Black truffle & pecorino</span></div><div class="price">Rs 2,200</div><button onclick="addToCart('Truffle Pasta - Rs 2200')">Add +</button></div>
+      <div class="item"><div><b>Pancakes</b><br><span>Berry & ricotta</span></div><div class="price">Rs 1,100</div><button onclick="addToCart('Pancakes - Rs 1100')">Add +</button></div>
+      <div class="item"><div><b>Signature Coffee</b><br><span>Espresso, rich foam</span></div><div class="price">Rs 600</div><button onclick="addToCart('Coffee - Rs 600')">Add +</button></div>
+    </div>
+  </div>
+
+  <!-- 2. PAKISTANI MENU -->
+  <div id="pakistani" class="menu-section">
+    <img src="Images/menu 03.jpeg" class="menu-img" alt="Pakistani Menu">
+    <h2 class="section-title">Order From Pakistani Menu</h2>
+    <div class="menu-list">
+      <div class="item"><div><b>Daal</b><br><span>Traditional lentils</span></div><div class="price">Rs 450</div><button onclick="addToCart('Daal - Rs 450')">Add +</button></div>
+      <div class="item"><div><b>Sabzi</b><br><span>Fresh vegetables</span></div><div class="price">Rs 420</div><button onclick="addToCart('Sabzi - Rs 420')">Add +</button></div>
+      <div class="item"><div><b>Roti</b><br><span>Hot tandoori roti</span></div><div class="price">Rs 80</div><button onclick="addToCart('Roti - Rs 80')">Add +</button></div>
+      <div class="item"><div><b>Chicken Curry</b><br><span>Spicy chicken curry</span></div><div class="price">Rs 750</div><button onclick="addToCart('Chicken Curry - Rs 750')">Add +</button></div>
+      <div class="item"><div><b>Rice</b><br><span>Steamed basmati rice</span></div><div class="price">Rs 350</div><button onclick="addToCart('Rice - Rs 350')">Add +</button></div>
+    </div>
+  </div>
+
+  <!-- 3. COLD DRINKS MENU -->
+  <div id="drinks" class="menu-section">
+    <img src="Images/menu 02.jpeg" class="menu-img" alt="Cold Drinks Menu">
+    <h2 class="section-title">Order From Cold Drinks Menu</h2>
+    <div class="menu-list">
+      <div class="item"><div><b>Coca Cola</b><br><span>Classic cola, ice & lemon</span></div><div class="price">4.50</div><button onclick="addToCart('Coca Cola - 4.50')">Add +</button></div>
+      <div class="item"><div><b>Pepsi</b><br><span>Crisp cola, over ice</span></div><div class="price">4.50</div><button onclick="addToCart('Pepsi - 4.50')">Add +</button></div>
+      <div class="item"><div><b>Fresh Juices</b><br><span>Orange • Mango • Green Detox</span></div><div class="price">6.00</div><button onclick="addToCart('Fresh Juices - 6.00')">Add +</button></div>
+      <div class="item"><div><b>Mint Margarita</b><br><span>Zesty mint & lime</span></div><div class="price">6.50</div><button onclick="addToCart('Mint Margarita - 6.50')">Add +</button></div>
+      <div class="item"><div><b>Lemonade</b><br><span>Fresh lemon with mint</span></div><div class="price">5.00</div><button onclick="addToCart('Lemonade - 5.00')">Add +</button></div>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+    <div class="end">
+    <div>
+      <h3>WS Mall</h3>
+      <p>WS Mall is the best online marketplace in <br>Pakistan for Colths, Shoes,fashion, beauty <br> and more. Enjoy secure Shopping, fast delivery <br>& Unbeatable prices nationwide.</p>
+    </div>
+    <div>
+      <h3>Customer Policies</h3>
+      <p>Privacy policy <br> Term & Conditions <br> Refund policy <br> Payment & Shipping <br> Cancellation policy </p></div>
+    <div> 
+      <h3>Info</h3>
+      <p>About Us <br> Contact Us <br> FAQs <br> Blogs <br>Reviews</p></div>
+      <div><h3>Seller</h3>
+      <p>Become a Seller <br> Brands</p></div>
+      <div><h3>Newsletter</h3>
+      <p>Subscribe to receive thelatest news, <br>Undates and Special offers from <b>WS Mall</b></p></div>
+    </div> 
+      <br>
+    <p>WS Mall | Lahore, Pakistan | Open 10 AM - 11 PM</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
